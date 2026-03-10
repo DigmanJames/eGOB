@@ -1,0 +1,7 @@
+{
+  "name": "eGOB - Community Reporting",
+  "description": "A modern platform for citizens to report community issues and track government responses in real-time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
